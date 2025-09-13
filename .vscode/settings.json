@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "01_FUNNCTIONS.C": "cpp",
+        "01_functions.C": "cpp",
+        "01_POINTERS.C": "cpp",
+        "01_PROBLEM.C": "cpp",
+        "02_POINTER_ARITHEMATIC.C": "cpp",
+        "01_DYNAMIC_MEOMORY_ALLOCATION.C": "cpp"
+    }
+}
